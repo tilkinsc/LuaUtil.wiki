@@ -20,7 +20,7 @@ The purpose of the constraint class is to keep a value between two points. Examp
 
 ## Metatables (Constructor's returned table)
 
-**__add, __sub, __mul, __div, __mod** - *All set the* Value *field to the value of calling the constrain function (see functions). The parameters are 1:*Min* 2:*Value*, with respective operator, used with whatever is being added 3:*Max. Returns itself.*
+**__add, __sub, __mul, __div, __mod** - *All set the* Value *field to the value of calling the constrain function (see functions). The parameters are 1*Min* 2*Value*, with respective operator, used with whatever is being added 3*Max. Returns itself.*
 
 ***
 
