@@ -5,6 +5,14 @@ The player class was designed to hold all data associated with a Player, given a
 
 ***
 
+## Fields
+
+**Table Stats** - *A dictionary that holds integer values only. Dictionary is indirectly indexed, per metatable.*
+
+**Table Data** - *A, starting blank, dictionary that holds any value that isn't static. Dictionary is indirectly indexed, per metatable.*
+
+***
+
 ## Constructor
 
 **Player new(Dictionary statics, Dictionary stats)** - *'statics' is a dictionary whose keys + values are amended to* Fields*, static meaning the keys don't change. 'stats' gets set to the* Stats *field, a table whose keys resolve to numbers.*
@@ -14,14 +22,6 @@ The player class was designed to hold all data associated with a Player, given a
 ## Metatables (Constructor's returned table)
 
 **__index** - *If the key was found in Stats, return the index found. else check the Data for the same key. Stats trump Data, logically.*
-
-***
-
-## Fields
-
-**Table Stats** - *A dictionary that holds integer values only. Dictionary is indirectly indexed, per metatable.*
-
-**Table Data** - *A, starting blank, dictionary that holds any value that isn't static. Dictionary is indirectly indexed, per metatable.*
 
 ***
 
