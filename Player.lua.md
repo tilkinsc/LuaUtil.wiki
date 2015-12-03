@@ -7,7 +7,7 @@ The player class was designed to hold all data associated with a Player, given a
 
 ## Constructor
 
-**Player new(statics, stats)** - *'statics' is a dictionary whose keys + values are amended to* Fields*, static meaning the keys don't change. 'stats' gets set to the* Stats *field, a table whose keys resolve to numbers.*
+**Player new(Dictionary statics, Dictionary stats)** - *'statics' is a dictionary whose keys + values are amended to* Fields*, static meaning the keys don't change. 'stats' gets set to the* Stats *field, a table whose keys resolve to numbers.*
 
 ***
 
