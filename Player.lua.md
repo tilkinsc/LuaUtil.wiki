@@ -33,3 +33,6 @@ The player class was designed to hold all data associated with a Player, given a
 
 **Number GetTotalStats(self)** - *Returns all the values of* Stats *summed.*
 
+***
+
+## Enumerations
