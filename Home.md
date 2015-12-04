@@ -1,5 +1,9 @@
 The Lua Util Wiki goes over the API.
 
-Classes:  
-Player.lua  
+*Classes:  *
 Constraint.lua  
+Math.lua  
+Player.lua  
+Table.lua  
+Vector2.lua  
+
