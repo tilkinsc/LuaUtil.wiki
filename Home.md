@@ -1,6 +1,6 @@
 The Lua Util Wiki goes over the API.
 
-*Classes:  *
+*Classes:*  
 Constraint.lua  
 Math.lua  
 Player.lua  
