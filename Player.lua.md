@@ -36,3 +36,5 @@ The player class was designed to hold all data associated with a Player, given a
 ***
 
 ## Enumerations
+
+*This class does not have enumerations.*
