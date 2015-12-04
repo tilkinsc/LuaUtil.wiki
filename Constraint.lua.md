@@ -1,6 +1,6 @@
 The purpose of the constraint class is to keep a value between two points. Example: a variable number will be kept either 2 or 8, or 2 or 8 itself.
 
-#Note: Currently only supports numbers, not strings
+###Note: Currently only supports numbers, not strings
 
 ## Fields
 
